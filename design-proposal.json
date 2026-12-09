@@ -1,0 +1,21 @@
+{
+  "site": "pranavedabali",
+  "url": "https://pranavedabali.com",
+  "folder": "D:/40 projects/pranavedabali",
+  "industry": "retreat",
+  "date": "2026-12-09",
+  "style": {
+    "primary": "#40 Glass + 3D Hybrid",
+    "supporting": ["#56 Frosted Glass UI", "#12 Organic Modernism"],
+    "layout": ["#62 Asymmetric Grid Design", "#27 Bento Grid"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "3D mouse-parallax hero", "3D coverflow rooms carousel", "horizontal image accordion", "scroll-scrubbed twin-row gallery"]
+  },
+  "fonts": ["Noto Serif Display"],
+  "palette": ["#8c7a46", "#6e5f33", "#f9f4ee", "#f2e9dd", "#24200f"],
+  "hero": "full-bleed pool-and-ocean photo with 3D mouse parallax, letter-rise 'Breathe Relax Just be' headline left, warm frosted-glass retreat panel with weekly start + rating bottom-right",
+  "sections": ["sanctuary: 3D fanned 4-photo stack that spreads on scroll + Google rating", "retreats bento (6 glass-caption photo tiles with tilt)", "rooms 3D coverflow with glass detail card", "yoga/ayurveda/aqua/bali horizontal image accordion", "food & garden asymmetric collage", "gallery two scroll-scrubbed rows", "contact & arrival split + footer"],
+  "motifs": ["lotus line mark from the logo as a large faint watermark", "warm frosted glass captions"],
+  "components": ["Site", "Tilt", "Coverflow", "Accordion"],
+  "header": "sticky solid paper header, olive logo, nav 17px",
+  "footer": "short dark-olive footer, one row logo / links / contact"
+}

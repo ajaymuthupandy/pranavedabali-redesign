@@ -1,0 +1,77 @@
+{
+  "$comment": "A-Eweb project profile. Copy to the project root as a-eweb.profile.json and fill it in. Values override the skill defaults for this site only. Keys starting with $ are notes.",
+  "site": "pranavedabali",
+  "originalUrl": "https://pranavedabali.com",
+  "originalDomain": "pranavedabali.com",
+  "siteType": "single-page",
+  "$siteType": "single-page | multi-page",
+  "industry": "yoga & ayurveda retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "$homePageLocked": "true when the user said 'do not touch the home page'",
+  "fonts": {
+    "logoFont": "Noto Serif Display",
+    "allowed": [
+      "Noto Serif Display"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#8c7a46",
+      "#6e5f33"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "$behaviour": "non-sticky | sticky | reveal-on-scroll-up",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "$sectionsFitOneScreen": "single-page (only on single-page sites) | true | false",
+    "exemptSelectors": [],
+    "$exemptSelectors": "CSS selectors of sections allowed to be taller than one screen, e.g. long blog posts"
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "$scrollAnimations": "none | subtle | rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#40 Glass + 3D Hybrid",
+    "supporting": [
+      "#56 Frosted Glass UI",
+      "#12 Organic Modernism"
+    ],
+    "layout": [
+      "#62 Asymmetric Grid Design",
+      "#27 Bento Grid"
+    ],
+    "interaction": [
+      "#72 Scroll-Triggered Animation Design",
+      "3D coverflow",
+      "image accordion"
+    ]
+  },
+  "notes": [
+    "German content (original site language). Logo is raster 240px only; upscaled 3x lanczos.",
+    "Native scroll + window.scrollTo for menu (no Lenis), per yarawellness lesson.",
+    "2026-12-09: user asked the rooms section to play through all rooms before the next section -> #zimmer is GSAP-pinned (desktop only). Hero redesigned: no italics anywhere."
+  ]
+}
